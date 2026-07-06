@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guessle — the word-guessing game for your Roku TV</title>
+<meta name="description" content="Guessle is a free, fully offline word-guessing game for Roku. Guess the five-letter word in six tries — Daily and Unlimited modes, colorblind-friendly, no ads, no sign-ups.">
+<style>
+  :root { --bg:#121826; --panel:#1A2233; --ink:#E8EAF0; --dim:#9AA3B2; --teal:#2EC4B6; --orange:#E8871E; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; }
+  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  header { text-align: center; margin-bottom: 2.5rem; }
+  header img.poster { width: 270px; max-width: 80%; height: auto; border-radius: 10px; }
+  h1 { font-size: 2rem; margin: 1rem 0 .25rem; letter-spacing: .04em; }
+  .tagline { color: var(--dim); font-size: 1.1rem; margin-top: 0; }
+  .screenshot { width: 100%; height: auto; border-radius: 10px; margin: 1.5rem 0; }
+  ul.features { list-style: none; padding: 0; }
+  ul.features li { background: var(--panel); border-left: 4px solid var(--teal); border-radius: 6px;
+                   padding: .7rem 1rem; margin: .6rem 0; }
+  ul.features li:nth-child(even) { border-left-color: var(--orange); }
+  .cta { background: var(--panel); border-radius: 10px; padding: 1.2rem; text-align: center; margin: 2rem 0; }
+  footer { color: var(--dim); font-size: .85rem; border-top: 1px solid #2A3347; padding-top: 1.2rem; margin-top: 2.5rem; }
+  a { color: var(--teal); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img class="poster" src="poster.png" alt="Guessle app icon — the word GUESSLE as a row of revealed puzzle tiles" width="540" height="405">
+  <h1>GUESSLE</h1>
+  <p class="tagline">Guess the five-letter word in six tries — on the biggest screen in the house.</p>
+</header>
+
+<p>Guessle brings the word-guessing game you love to your Roku TV. After each guess, every
+letter shows whether it's in the right spot, in the word somewhere else, or not in the word
+at all. Simple to learn, satisfying to master, and made for playing together from the couch.</p>
+
+<img class="screenshot" src="screenshot-board.jpg" alt="A Guessle round in progress: guessed rows with teal and orange tiles carrying square and diamond shape badges, above the on-screen keyboard" width="1920" height="1080">
+
+<ul class="features">
+  <li><strong>Daily</strong> — one puzzle per calendar day, the same word for everyone. Keep the streak alive!</li>
+  <li><strong>Unlimited</strong> — a fresh random word whenever you like, as many rounds as you want.</li>
+  <li><strong>Made for the remote</strong> — big readable tiles and an easy on-screen keyboard, no typing hardware needed.</li>
+  <li><strong>No time pressure, ever</strong> — pause mid-round, pass the remote, come back later; your round picks up where you left off.</li>
+  <li><strong>Colorblind-friendly</strong> — tiles carry shapes as well as colors, so everyone reads the board the same way.</li>
+  <li><strong>Completely free and completely offline</strong> — no internet required, no ads, no purchases, no accounts, no data collection.</li>
+</ul>
+
+<div class="cta">
+  <strong>Find Guessle in the Roku Streaming Store</strong><br>
+  <span style="color:var(--dim)">Free — search "Guessle" on your Roku device.</span>
+</div>
+
+<footer>
+  <p>Word lists derived in part from the 2of12 list of the 12dicts package, compiled by Alan
+  Beale; the ENABLE2K word list (public domain); and SCOWL, © 2000–2018 Kevin Atkinson, used
+  under its permissive license.</p>
+  <p><a href="https://charleslush.github.io/guessle-privacy/">Privacy Policy</a> ·
+     <a href="https://charleslush.github.io/guessle-privacy/terms.html">Terms of Use</a> ·
+     Contact: <a href="mailto:lush.home@icloud.com">lush.home@icloud.com</a></p>
+</footer>
+</main>
+</body>
+</html>
